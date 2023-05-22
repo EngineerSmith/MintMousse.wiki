@@ -1,0 +1,1 @@
+The builder was created to make it more "easier" to handle setting up your console; and not having a long table filled with lots of different strings that are hard to understand at a glance.
