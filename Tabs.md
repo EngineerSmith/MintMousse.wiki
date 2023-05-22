@@ -3,3 +3,17 @@ Tabs are bread to your Mint Mousse console sandwich. Without them; you can't dis
 ## Name
 ## Components
 # Example
+```lua
+local website = {
+  title = "Example website"
+  tabs = {
+    {
+      name = "Dashboard",
+      components = { ... }
+    }, {
+      name = "Logs",
+      components = { ... }
+    }
+  }
+}
+```
