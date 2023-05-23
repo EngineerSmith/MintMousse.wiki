@@ -29,8 +29,7 @@ This will be the shape behind the emoji; this can be "rect", or "circle".
 ### Round [Boolean]
 This will add rounded corners to the rect shape so it isn't as brutel with it's sharp corners. 
 ### Color [String]
-This will define the color of the shape. You can use this image, or go to the [following link](https://www.w3.org/TR/SVG11/types.html#ColorKeywords) which defines all the color keywords that can be used.
-![svg color swatch](https://upload.wikimedia.org/wikipedia/commons/e/e7/SVG1.1_Color_Swatch.svg)
+This will define the color of the shape. You can go to the [following link](https://www.w3.org/TR/SVG11/types.html#ColorKeywords) which defines all the color keywords that can be used. You can also check [this file](https://github.com/EngineerSmith/MintMousse/blob/main/svg.lua).
 ### InsideColor / OutsideColor [String]
 InsideColor defines the color used within the shape; whilst outsideColor defines the color used for the outline of the shape.
 ##
